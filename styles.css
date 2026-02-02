@@ -1,0 +1,171 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap");
+
+:root {
+  --bg: #f8f6f3;
+  --card: #ffffff;
+  --text: #2e2e2e;
+  --accent: #b08968;
+}
+
+body.dark {
+  --bg: #121212;
+  --card: #1e1e1e;
+  --text: #f1f1f1;
+  --accent: #d4a373;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
+
+/* HEADER */
+.hero {
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+.hero p {
+  margin-top: 0.3rem;
+  color: var(--accent);
+}
+
+#toggleTheme {
+  font-size: 1.4rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* FILTROS */
+.filters {
+  display: flex;
+  gap: 0.5rem;
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+.filters button {
+  padding: 0.6rem 1rem;
+  border-radius: 20px;
+  border: none;
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.filters .active {
+  background: var(--accent);
+  color: white;
+}
+
+/* MENÚ */
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+/* TARJETAS */
+.card {
+  background: var(--card);
+  padding: 1rem;
+  border-radius: 18px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.06);
+  animation: fadeUp 0.6s ease forwards;
+  opacity: 0;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.card:active {
+  transform: scale(0.97);
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 0.6rem;
+}
+
+.card h3 {
+  margin: 0.2rem 0;
+}
+
+.card p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.card span {
+  display: block;
+  margin-top: 0.5rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+.featured-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #f4f4f4;
+  border-radius: 16px;
+}
+
+/* RECOMENDADO: mostrar imagen completa */
+.featured-card img {
+  height: auto; /* ❗ clave */
+  max-height: 260px;
+  object-fit: contain; /* ❗ clave */
+  background: #f4f4f4;
+  padding: 0.5rem;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.85rem;
+  opacity: 0.6;
+}
+
+/* ANIMACIÓN */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

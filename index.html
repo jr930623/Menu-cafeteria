@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <link rel="icon" href="OIP.webp" />
+    <meta charset="UTF-8" />
+    <title>Café Aurora</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div>
+        <h1>Café Aurora</h1>
+        <p>Café de especialidad & momentos tranquilos</p>
+      </div>
+      <button id="toggleTheme" aria-label="Cambiar tema">🌙</button>
+    </header>
+
+    <nav class="filters">
+      <button data-filter="all" class="active">Todo</button>
+      <button data-filter="hot">☕ Calientes</button>
+      <button data-filter="cold">🧊 Fríos</button>
+      <button data-filter="bakery">🥐 Panadería</button>
+      <button data-filter="dessert">🍰 Postres</button>
+    </nav>
+
+    <main class="menu">
+      <!-- RECOMENDADOS -->
+      <section class="featured">
+        <h2>⭐ Recomendados de la Casa</h2>
+
+        <div class="card hot featured-card">
+          <img src="OIP.webp" alt="Latte Aurora" />
+          <h3>Latte Aurora</h3>
+          <p>Nuestra receta insignia, suave y cremosa</p>
+          <span>$8.500</span>
+        </div>
+      </section>
+
+      <!-- MENÚ GENERAL -->
+      <section class="card hot">
+        <img src="espresso-kaffee-kaffeebohnen.webp" alt="Espresso" />
+        <h3>Espresso</h3>
+        <p>Intenso y aromático</p>
+        <span>$5.000</span>
+      </section>
+
+      <section class="card hot">
+        <img src="OIP.webp" alt="Latte" />
+        <h3>Latte</h3>
+        <p>Leche vaporizada y espresso</p>
+        <span>$8.000</span>
+      </section>
+
+      <section class="card cold">
+        <img src="Cold-Brew-Coffee.webp" alt="Cold Brew" />
+        <h3>Cold Brew</h3>
+        <p>Extracción en frío 12 horas</p>
+        <span>$9.000</span>
+      </section>
+
+      <section class="card bakery">
+        <img src="R.jpg" alt="Croissant" />
+        <h3>Croissant</h3>
+        <p>Mantequilla francesa</p>
+        <span>$4.500</span>
+      </section>
+
+      <section class="card dessert">
+        <img src="cheesecake-8.jpg" alt="Cheesecake" />
+        <h3>Cheesecake</h3>
+        <p>Estilo New York</p>
+        <span>$7.000</span>
+      </section>
+    </main>
+
+    <footer>
+      <p>Menú digital premium · Café Aurora ☕</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
